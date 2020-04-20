@@ -1,0 +1,72 @@
+<h3><b>Template:</b></h3>
+Calcite (UGS's current, full-screen web mapping application user interface)
+
+<h3><b>Project Timing:</b></h3>
+<b>What time does this project need completed by?</b>
+-N/A (not grant-funded)
+
+<h3><b>Project Charge Code:</b></h3>
+<b>1)What is the charge code?</b>
+-N/A
+
+<b>2)How many hours can Web Services charge to it?</b>
+-N/A
+
+<h3><b>Project Scope:</b></h3>
+<b>1) What data layer(s) do you want? (point/polygon/line/raster)</b>
+-Luminescence Samples
+-Radiocarbon Samples
+-Argon Samples
+-Rubidium-Strontium Samples
+-Uranium-Thorium-Lead Samples
+-Fission Track Samples
+-Cosmogenic Samples
+-Project Areas
+
+<b>2) What do you want the popups to look like?</b>
+-Luminescence Samples (example)
+Title: Luminescence Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>RC</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="1" data-id="187">   <b>Identification: </b></span>ITL-48<br><span class="bold" title="">  <b>Results</b></span><br><span class="bold" title="Dating Type">  <b> Type: </b></span>1<br><span class="bold" title="Conventional Age">   <b>Age: </b></span>7000.00 ± 800.00 yr (1σ error)<br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click </a><br><span class="bold" title="Show complete report for ITL-48"><b>Detailed Report: </b></span><a href="https://geodata.geology.utah.gov/pages/view.php?ref=29024" target="_blank">Opens in new tab</a></div>
+
+-Radiocarbon Samples (example)
+Title: Radiocarbon (14C) Sample and Dating Details
+Content: <div><span class="bold" title=""><b> 2015 Oviatt Lake Bonneville Geochronology Data (OLB) </b></span><br><span class="bold" title=""><b> Sample</b></span><br> <span id="chronID" class="bold" data-lyr="2" data-id="746">  <b>Identification: </b></span>Oviatt 354<br><span class="bold" title="Sample Material">  <b>Material: </b></span>Marl<br><span class="bold" title=""> <b>Results</b></span><br><span class="bold" title="Dating Type">  <b>Type: </b></span>C<br><span class="bold" title="Conventional Age">  <b>Conventional Age: </b></span>29000.00 ± 1000 yr (1σ error)<br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click </a><br><span class="bold"><b>Detailed Report: </b></span>Detailed report not currently available.</div>
+
+-Argon Samples (example)
+Title: Argon (39Ar/40Ar) Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>U.S. Geologival Survey National Geochronological Database (Import) (NGD)</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="3" data-id="501">   <b>Identification: </b></span>USGS NGD Record 17445<br><span class="bold" title="Sample Material">   <b>Material: </b></span>Ash-flow tuff biotite<br><span class="bold" title="Conventional Age">   <b>Age: </b></span>35.20 ± 1.30 yr (1σ error)<br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click </a><br><span class="bold"><b>Detailed Report: </b></span>Detailed report not currently available.</div>
+
+-Rubidium-Strontium Samples (example)
+Title: Rubidium-Strontium Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>U.S. Geologival Survey National Geochronological Database (Import) (NGD)</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="5" data-id="1">   <b>Identification: </b></span>USGS NGD Record 728<br><span class="bold" title="Sample Material">   <b>Material: </b></span>biotite<br><span class="bold" title="Conventional Age">   <b>Age: </b></span>728 yr <br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click </a><br><span class="bold"><b>Detailed Report: </b></span>Detailed report not currently available.</div>
+
+-Uranium-Thorium-Lead Samples (example)
+Title: Uranium-Thorium-Lead Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>Radioactive and Isotopic Age Determinations of Utah Rocks 1970 (RIADU)</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="4" data-id="67">   <b>Identification: </b></span>NA<br><span class="bold" title="Sample Material">   <b>Material: </b></span>quartz monzonite<br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click </a><br><span class="bold" title="Show complete report for NA"><b>Detailed Report: </b></span><a href="https://geodata.geology.utah.gov/pages/view.php?ref=59216" target="_blank">Opens in new tab</a></div>
+
+-Fission Track Samples (example)
+Title: Fission Track Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>U.S. Geologival Survey National Geochronological Database (Import) (NGD)</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="6" data-id="69">   <b>Identification: </b></span>USGS NGD Record 11924<br><span class="bold" title="Sample Material">   <b>Material: </b></span>zircon<br><span class="bold" title="Conventional Age">   <b>Age: </b></span>20.30 yr <br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click</a><br><span class="bold"><b>Detailed Report: </b></span>Detailed report not currently available.</div>
+
+-Cosmogenic Samples (example)
+Title: Cosmogenic Dating Result Summary
+Content: <div><span class="bold" title=""></span><b>ZCRA</b><br><span class="bold" title="">  <b>Sample</b></span><br><span id="chronID" class="bold" data-lyr="7" data-id="12">   <b>Identification: </b></span>Z-10b<br><span class="bold" title="Conventional Age">   <b>Age: </b></span>4.72 yr <br><span class="bold"><b>Preview All Available Data: </b></span><a id="dataDetail">Click</a><br><span class="bold"><b>Detailed Report: </b></span>Detailed report not currently available.</div>
+
+-Project Areas (example)
+Title: The Divide 7.5 min Geologic Map (TDM)
+Content: <div><span class="bold" title="Project Type"><strong>Project</strong></span><br><span id="chronID" class="bold" data-lyr="0" data-id="23">  <strong>Identification Code: </strong></span>TDM<br><span class="bold" title="Type">  <strong>Type: </strong></span>Geologic Map<br><span class="bold" title="Project Location">  <strong>Location: </strong></span>Washington County, Utah<br><span class="bold"><strong>View Project and Organization Details: </strong></span><a id="dataDetail">Click</a><br><span class="bold" title="Organization"><strong>Organization: </strong></span><br>  Utah Geological Survey<br></div>
+
+<b>3) What attributes do you want shown in the popups?</b>
+-See Martha's DB Design Wiki (wiki or something of Martha's choosing)
+
+<b>4) What layers do you want on by default?</b>
+-All
+
+<b>5) What kind of search functionality do you need (if any)?</b>
+-Search by project, sample, or place
+
+<b>6) Please outline any other functionality you require in this document:</b>
+-Preview all available sample data in new panel
+
+<b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/geochron/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
+
