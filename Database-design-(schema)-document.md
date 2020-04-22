@@ -6,7 +6,7 @@ Projects: \Geodatabase\Geochronology_Data_20180501.gdb
 
 Minerals: \Geodatabase\Geochronology_Data_20190913.gdb
 
-**geodatabase** - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
+**Geodatabase** - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
 
 # 2. Schema
 Database schema is documented [here](https://drive.google.com/file/d/1AFdFrJg3EhuMSuS7nMsLV8fpIoHXBN0c/view?usp=sharing). This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final geodatabase for each feature class (there are no tables or relationship classes)
