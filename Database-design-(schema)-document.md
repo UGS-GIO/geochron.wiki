@@ -19,7 +19,9 @@ Indexes – none existing
 
 # 3. Permissions
 Editing version: Gordon Douglass (and anyone with access to the location it is stored)
+
 Final version: Martha Jensen and Marshall Robinson
+
 ArcGIS Server: Public version for web application consumption
 
 # 4. Workflow
