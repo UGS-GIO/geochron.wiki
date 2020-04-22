@@ -1,12 +1,12 @@
 # 1. Database Name
-Multiple gdbs that Hazards maintains on the L drive - _Editing_ Versions 
+**Multiple gdbs** that Hazards maintains on the L drive - _Editing_ Versions 
 L- GeoHaz-20170207_Geochronology – use newest map to access data (current new map is 20191029 but that changes)
 
 Projects: \Geodatabase\Geochronology_Data_20180501.gdb
 
 Minerals: \Geodatabase\Geochronology_Data_20190913.gdb
 
-geodatabase - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
+**geodatabase** - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
 
 # 2. Schema
 Database schema is documented [here](https://drive.google.com/file/d/1AFdFrJg3EhuMSuS7nMsLV8fpIoHXBN0c/view?usp=sharing). This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final geodatabase for each feature class (there are no tables or relationship classes)
