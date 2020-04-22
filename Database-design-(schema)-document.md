@@ -1,0 +1,27 @@
+# 1. Database Name
+Multiple gdbs that Hazards maintains on the L drive - _Editing_ Versions 
+L- GeoHaz-20170207_Geochronology – use newest map to access data (current new map is 20191029 but that changes)
+Projects: \Geodatabase\Geochronology_Data_20180501.gdb
+Minerals: \Geodatabase\Geochronology_Data_20190913.gdb
+
+geodatabase - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
+
+# 2. Schema
+Database schema is documented [here](https://drive.google.com/file/d/1AFdFrJg3EhuMSuS7nMsLV8fpIoHXBN0c/view?usp=sharing). This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final geodatabase for each feature class (there are no tables or relationship classes)
+Field Names used in the app need to be documented—work with Hazards to document field names in a copy of the schema document.
+Domains - none existing in the database currently
+Indexes – none existing
+
+# 3. Permissions
+Editing version: Gordon Douglass (and anyone with access to the location it is stored)
+Final version: Martha Jensen and Marshall Robinson
+ArcGIS Server: Public version for web application consumption
+
+# 4. Workflow
+The Hazards GIS Manager maintains the geochronology data on the L Drive. When it is time to republish the data, the Data Manager transfers the data to the app server.  The data cannot be published from the L drive due to file locations being more than the maximum character length to publish to ArcGIS Server. Once the data is loaded onto the apps server, the data manager overwrites the map server on ArcGIS Server.
+
+# 5. Update schedule
+Gordon? 2x per year? Fiscal year? As-needed?
+
+# 6. Data services
+https://github.com/UGS-GIO/xxx/wiki/Data---Service-locations
