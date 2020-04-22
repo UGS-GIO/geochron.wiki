@@ -10,8 +10,11 @@ Minerals: \Geodatabase\Geochronology_Data_20190913.gdb
 
 # 2. Schema
 Database schema is documented [here](https://drive.google.com/file/d/1AFdFrJg3EhuMSuS7nMsLV8fpIoHXBN0c/view?usp=sharing). This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final geodatabase for each feature class (there are no tables or relationship classes)
+
 Field Names used in the app need to be documented—work with Hazards to document field names in a copy of the schema document.
+
 Domains - none existing in the database currently
+
 Indexes – none existing
 
 # 3. Permissions
