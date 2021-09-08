@@ -14,6 +14,8 @@ Fission-Track:  https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/
 
 Cosmogenic: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/7
 
-Tephrochronology: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/8Tritium: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/9
+Tephrochronology: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/8
+
+Tritium: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/9
 
 Haz Laboratory table: https://webmaps.geology.utah.gov/arcgis/rest/services/Hazards/Geochronology/MapServer/10
