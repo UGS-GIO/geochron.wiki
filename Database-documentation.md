@@ -1,7 +1,7 @@
 # 1. Database Name
 **Multiple gdbs** that the Hazards dept (Gordon) maintains on the L drive - _Editing_ Versions 
 
-All data has been **MOVED** to the ughp sde and is currently being worked on there. Once completed, this workflow will need to be updated.
+All data has been **MOVED** to the ughp sde and is currently being worked on there. Once completed, this workflow will need to be updated. More info here: https://docs.google.com/document/d/1YkzOC2677oZflXRE-SEtE4jc-iQcVjrcEJ_i1mXvI8M/edit#
 
 
 **Geodatabase** - _Final_ Version (web application version) – on geology server – apps – geochron – mxd
