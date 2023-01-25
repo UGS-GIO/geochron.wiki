@@ -23,7 +23,7 @@ Final version: Martha Jensen and Marshall Robinson
 ArcGIS Server: Public version for web application consumption
 
 # 4. Workflow
-The Hazards GIS Manager maintains the geochronology data on the L Drive. When it is time to republish the data, the Data Manager transfers the data to the app server ([here]("\\168.180.168.181\geology\html\apps\geochron\mxds\Geochronology_Final.mxd")).  The data cannot be published from the L drive due to file locations being more than the maximum character length to publish to ArcGIS Server. Once the data is loaded onto the apps server, the data manager overwrites the map server on ArcGIS Server.
+The Hazards GIS Manager maintains the geochronology data on the L Drive. When it is time to republish the data, the Data Manager transfers the data to the app server "\\168.180.168.181\geology\html\apps\geochron\mxds\Geochronology_Final.mxd".  The data cannot be published from the L drive due to file locations being more than the maximum character length to publish to ArcGIS Server. Once the data is loaded onto the apps server, the data manager overwrites the map server on ArcGIS Server.
 
 # 5. Update schedule
 Gordon? 2x per year? Fiscal year? As-needed?
